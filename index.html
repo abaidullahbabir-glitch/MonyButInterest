@@ -37,12 +37,12 @@ let interest = parseFloat(document.getElementById("interest").value);
 let time = parseFloat(document.getElementById("years").value);
 
 let monthlyInterset = interest/100/12;
-let month = years*12;
+let month = time*12;
 
 // EMI FORMULA
 
-const x = Math.pow(1 + interest, month);
-      const monthlyPayment = (amount * x * interest) / (x - 1);
+const x = Math.pow(1 + monthlyInterset, month);
+      const monthlyPayment = (amount * x * monthlyInterset) / (x - 1);
 
 if (isFinite(monthlyPayment)){
 	let totalPayment = monthlyPayment*month;
